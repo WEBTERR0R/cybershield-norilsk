@@ -6,7 +6,12 @@
   <g transform="translate(110 136)">
     <rect width="150" height="150" rx="34" fill="#2563eb"/>
     <path d="M75 24 116 40v32c0 34-17 58-41 70-24-12-41-36-41-70V40l41-16Z" fill="none" stroke="#fff" stroke-width="8"/>
-    <path d="M56 76h38M75 57v38" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+    <path d="M50 60 67 70M100 60 83 70M52 112l21-14M98 112 77 98" fill="none" stroke="#bfdbfe" stroke-width="6" stroke-linecap="round"/>
+    <path d="M75 45 86 70l25 13-25 13-11 27-11-27-25-13 25-13 11-25Z" fill="#fff"/>
+    <circle cx="50" cy="60" r="7" fill="#bfdbfe"/>
+    <circle cx="100" cy="60" r="7" fill="#bfdbfe"/>
+    <circle cx="52" cy="112" r="7" fill="#bfdbfe"/>
+    <circle cx="98" cy="112" r="7" fill="#bfdbfe"/>
   </g>
   <text x="110" y="350" fill="#fff" font-family="Arial, sans-serif" font-size="74" font-weight="800">КиберЩит Норильск</text>
   <text x="110" y="420" fill="#bfdbfe" font-family="Arial, sans-serif" font-size="36" font-weight="700">Защита от цифрового мошенничества для каждого</text>

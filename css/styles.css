@@ -1227,11 +1227,7 @@ h4 {
 }
 
 .preloader-mark path {
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 3;
-  stroke-linecap: round;
-  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
 }
 
 .preloader span {
@@ -1718,19 +1714,33 @@ h4 {
   height: 28px;
 }
 
-.brand-mark path:first-child {
-  fill: rgba(255, 255, 255, 0.16);
+.brand-mark .mark-shield,
+.preloader-mark .mark-shield {
+  fill: rgba(255, 255, 255, 0.18);
   stroke: currentColor;
   stroke-width: 2.2;
+  stroke-linejoin: round;
 }
 
-.brand-mark path:not(:first-child),
-.brand-mark circle {
+.brand-mark .mark-line,
+.preloader-mark .mark-line {
   fill: none;
-  stroke: currentColor;
-  stroke-width: 2.6;
+  stroke: #bfdbfe;
+  stroke-width: 1.7;
   stroke-linecap: round;
-  stroke-linejoin: round;
+  opacity: 0.9;
+}
+
+.brand-mark .mark-star,
+.preloader-mark .mark-star {
+  fill: #ffffff;
+  stroke: none;
+}
+
+.brand-mark .mark-node,
+.preloader-mark .mark-node {
+  fill: #bfdbfe;
+  stroke: none;
 }
 
 .brand-subtitle {
@@ -1929,17 +1939,28 @@ h4 {
   margin-bottom: 10px;
 }
 
-.brand-orbit-mark path:first-child {
+.brand-orbit-mark .mark-shield {
   fill: rgba(255, 255, 255, 0.12);
   stroke: currentColor;
   stroke-width: 2.4;
+  stroke-linejoin: round;
 }
 
-.brand-orbit-mark path:not(:first-child) {
+.brand-orbit-mark .mark-line {
   fill: none;
-  stroke: currentColor;
-  stroke-width: 3;
+  stroke: #bfdbfe;
+  stroke-width: 1.7;
   stroke-linecap: round;
+}
+
+.brand-orbit-mark .mark-star {
+  fill: #fff;
+  stroke: none;
+}
+
+.brand-orbit-mark .mark-node {
+  fill: #bfdbfe;
+  stroke: none;
 }
 
 .threat-center b,

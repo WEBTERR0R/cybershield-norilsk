@@ -2,5 +2,10 @@
   <rect width="180" height="180" rx="36" fill="#0f172a"/>
   <circle cx="90" cy="90" r="62" fill="#2563eb"/>
   <path d="M90 34 128 48v32c0 31-15 53-38 66-23-13-38-35-38-66V48l38-14Z" fill="none" stroke="#fff" stroke-width="9"/>
-  <path d="M70 92h40M90 72v40" stroke="#fff" stroke-width="10" stroke-linecap="round"/>
+  <path d="M62 70 82 82M118 70 98 82M64 126l24-16M116 126 92 110" fill="none" stroke="#bfdbfe" stroke-width="7" stroke-linecap="round"/>
+  <path d="M90 54 102 82l28 14-28 14-12 30-12-30-28-14 28-14 12-28Z" fill="#fff"/>
+  <circle cx="62" cy="70" r="8" fill="#bfdbfe"/>
+  <circle cx="118" cy="70" r="8" fill="#bfdbfe"/>
+  <circle cx="64" cy="126" r="8" fill="#bfdbfe"/>
+  <circle cx="116" cy="126" r="8" fill="#bfdbfe"/>
 </svg>
