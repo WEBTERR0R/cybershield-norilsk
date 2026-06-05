@@ -15,7 +15,6 @@ function initLatestSchemes() {
         </article>
       `).join("")}
     </div>
-    <p class="data-note">Данные продублированы в <code>data/latest-schemes.json</code>, чтобы карточки было удобно обновлять.</p>
   `;
 }
 

@@ -1776,6 +1776,7 @@ h4 {
   z-index: 2;
   display: block;
   width: 100%;
+  height: auto;
   max-width: 620px;
   margin: 0 auto;
 }
@@ -1825,7 +1826,7 @@ h4 {
 }
 
 .section-art {
-  display: block;
+  display: none;
   width: 88px;
   height: 64px;
   margin-bottom: 22px;
@@ -2345,7 +2346,12 @@ h4 {
   }
 
   .hero-illustration {
+    height: auto;
     margin-bottom: 18px;
+  }
+
+  .security-visual .hero-figure {
+    display: none;
   }
 
   .threat-map-shell {
