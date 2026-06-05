@@ -1,0 +1,1205 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0f172a" />
+    <meta name="color-scheme" content="light" />
+    <meta
+      name="description"
+      content="КиберЩит Норильск — интерактивная образовательная платформа о защите от цифрового мошенничества для жителей Норильска."
+    />
+    <meta
+      name="keywords"
+      content="КиберЩит Норильск, мошенничество, кибербезопасность, фишинг, Госуслуги, телефонные мошенники, цифровая грамотность"
+    />
+    <meta name="author" content="КиберЩит Норильск" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://webterr0r.github.io/cybershield-norilsk/" />
+    <meta property="og:title" content="КиберЩит Норильск" />
+    <meta
+      property="og:description"
+      content="Интерактивная платформа по противодействию цифровому мошенничеству: тренажеры, квиз, памятки и личный прогресс."
+    />
+    <meta property="og:image" content="https://webterr0r.github.io/cybershield-norilsk/assets/og-image.svg" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://webterr0r.github.io/cybershield-norilsk/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="КиберЩит Норильск" />
+    <meta
+      name="twitter:description"
+      content="Защита от цифрового мошенничества для каждого: интерактивные тренажеры и понятные памятки."
+    />
+    <meta name="twitter:image" content="https://webterr0r.github.io/cybershield-norilsk/assets/og-image.svg" />
+    <title>КиберЩит Норильск</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.svg" />
+    <link rel="manifest" href="manifest.json" />
+    <meta name="msapplication-config" content="browserconfig.xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#top">Перейти к основному содержанию</a>
+    <div class="preloader" id="preloader" role="status" aria-live="polite">
+      <div class="preloader-mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48">
+          <path d="M24 4 40 10v12c0 10.5-6.4 18.2-16 22-9.6-3.8-16-11.5-16-22V10l16-6Z" />
+          <path d="M17 24h14M24 17v14" />
+        </svg>
+      </div>
+      <span>КиберЩит Норильск загружается</span>
+    </div>
+    <div class="offline-banner" id="offline-banner" role="status" aria-live="polite">
+      Сайт работает в автономном режиме
+    </div>
+    <div class="notification-region" id="notification-region" aria-live="polite" aria-atomic="true"></div>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="#top" aria-label="На главную">
+          <span class="logo-mark brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 48 48" role="img">
+              <path d="M24 4 40 10v12c0 10.5-6.4 18.2-16 22-9.6-3.8-16-11.5-16-22V10l16-6Z" />
+              <path d="M17 24h14M24 17v14M17.5 16.5 31 30" />
+              <circle cx="24" cy="24" r="4" />
+            </svg>
+          </span>
+          <span class="logo-text">
+            <strong>КиберЩит Норильск</strong>
+            <small>Защита от цифрового мошенничества</small>
+          </span>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-label="Открыть меню" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="site-nav" aria-label="Основная навигация">
+          <a href="#fraud-types">Виды мошенничества</a>
+          <a href="#threat-map">Карта угроз</a>
+          <a href="#training">Тренажер</a>
+          <a href="#protection">Как защититься</a>
+          <a href="#if-deceived">Если обманули</a>
+          <a href="#seniors">Памятка</a>
+          <a href="#resources">Ресурсы</a>
+          <a class="nav-emergency" href="#contacts">Помощь</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <p class="eyebrow hero-eyebrow"><i data-lucide="shield-check"></i> КиберЩит Норильск</p>
+            <h1>Не спешите. Проверьте. Сохраните деньги и данные.</h1>
+            <p class="brand-subtitle">Защита от цифрового мошенничества для каждого</p>
+            <p class="hero-text">
+              Современные мошенники звонят, пишут в мессенджерах, создают поддельные сайты и даже используют
+              искусственный интеллект. Этот сайт помогает быстро распознать обман и понять, что делать дальше.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#protection"><i data-lucide="lock-keyhole"></i> Правила защиты</a>
+              <a class="button button-secondary" href="#if-deceived"><i data-lucide="circle-help"></i> Если уже обманули</a>
+            </div>
+            <div class="hero-stats" aria-label="Краткая статистика">
+              <div class="stat-card">
+                <strong>134,2 млн</strong>
+                <span>мошеннических операций предотвратили банки в 2025 году</span>
+              </div>
+              <div class="stat-card">
+                <strong>13,9 трлн ₽</strong>
+                <span>средств клиентов удалось защитить антифрод-системами</span>
+              </div>
+              <div class="stat-card">
+                <strong>29,3 млрд ₽</strong>
+                <span>похищено у граждан, по данным Банка России за 2025 год</span>
+              </div>
+            </div>
+          </div>
+
+          <aside class="security-visual" aria-label="Иллюстрация цифровой защиты">
+            <figure class="hero-figure">
+            <svg class="hero-illustration" viewBox="0 0 620 560" role="img" aria-labelledby="heroArtTitle">
+              <title id="heroArtTitle">Щит цифровой безопасности с устройствами и защищенными данными</title>
+              <defs>
+                <linearGradient id="shieldGradient" x1="0" x2="1" y1="0" y2="1">
+                  <stop offset="0" stop-color="#60A5FA" />
+                  <stop offset="0.52" stop-color="#2563EB" />
+                  <stop offset="1" stop-color="#1E293B" />
+                </linearGradient>
+                <linearGradient id="orangeGradient" x1="0" x2="1">
+                  <stop offset="0" stop-color="#FDBA74" />
+                  <stop offset="1" stop-color="#F97316" />
+                </linearGradient>
+                <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+                  <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#020617" flood-opacity="0.28" />
+                </filter>
+              </defs>
+
+              <g class="network-lines" fill="none" stroke="#93C5FD" stroke-width="2" opacity="0.42">
+                <path d="M110 150 C190 86 258 96 310 160 S438 224 512 132" />
+                <path d="M98 390 C188 320 246 360 316 300 S462 250 536 322" />
+                <path d="M160 90 214 188 106 286 210 430" />
+                <path d="M470 92 414 188 526 292 420 430" />
+              </g>
+              <g class="network-dots">
+                <circle cx="110" cy="150" r="6" />
+                <circle cx="512" cy="132" r="6" />
+                <circle cx="106" cy="286" r="5" />
+                <circle cx="536" cy="322" r="5" />
+                <circle cx="210" cy="430" r="6" />
+                <circle cx="420" cy="430" r="6" />
+              </g>
+
+              <g class="device-card phone-art" filter="url(#softShadow)">
+                <rect x="52" y="184" width="108" height="184" rx="24" fill="#F8FAFC" />
+                <rect x="70" y="220" width="72" height="88" rx="10" fill="#DBEAFE" />
+                <rect x="82" y="324" width="48" height="8" rx="4" fill="#2563EB" />
+                <circle cx="106" cy="342" r="8" fill="#E2E8F0" />
+                <path d="M91 255h30M91 273h44" stroke="#1E293B" stroke-width="6" stroke-linecap="round" />
+              </g>
+
+              <g class="device-card card-art" filter="url(#softShadow)">
+                <rect x="420" y="184" width="150" height="96" rx="20" fill="#FFFFFF" />
+                <rect x="440" y="208" width="44" height="28" rx="8" fill="url(#orangeGradient)" />
+                <path d="M440 252h82M440 266h48" stroke="#1E293B" stroke-width="7" stroke-linecap="round" opacity="0.75" />
+              </g>
+
+              <g class="device-card desktop-art" filter="url(#softShadow)">
+                <rect x="398" y="330" width="164" height="104" rx="18" fill="#F8FAFC" />
+                <rect x="418" y="350" width="124" height="58" rx="10" fill="#DBEAFE" />
+                <path d="M468 434h24l10 30h-44l10-30Z" fill="#CBD5E1" />
+                <path d="M444 466h72" stroke="#F8FAFC" stroke-width="12" stroke-linecap="round" />
+                <path d="M438 380h32M438 394h78" stroke="#2563EB" stroke-width="6" stroke-linecap="round" />
+              </g>
+
+              <g class="warning-art" filter="url(#softShadow)">
+                <circle cx="148" cy="118" r="34" fill="#FEF2F2" />
+                <path d="M148 96 170 136h-44l22-40Z" fill="#EF4444" />
+                <path d="M148 111v12M148 131h.1" stroke="#fff" stroke-width="6" stroke-linecap="round" />
+              </g>
+
+              <g class="data-art" filter="url(#softShadow)">
+                <rect x="90" y="404" width="150" height="82" rx="18" fill="#FFFFFF" />
+                <path d="M120 430h80M120 450h54" stroke="#2563EB" stroke-width="8" stroke-linecap="round" />
+                <circle cx="204" cy="450" r="18" fill="#ECFDF5" />
+                <path d="m196 450 6 6 12-16" fill="none" stroke="#10B981" stroke-width="5" stroke-linecap="round" />
+              </g>
+
+              <g class="main-shield" filter="url(#softShadow)">
+                <path d="M310 94 430 138v94c0 83-48 144-120 176-72-32-120-93-120-176v-94l120-44Z" fill="url(#shieldGradient)" />
+                <path d="M310 126 394 156v72c0 59-32 102-84 128-52-26-84-69-84-128v-72l84-30Z" fill="rgba(255,255,255,0.13)" />
+                <path d="M268 250h84M310 208v84M278 216l66 66" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round" opacity="0.94" />
+                <circle cx="310" cy="250" r="24" fill="#F97316" />
+                <path d="m300 250 8 8 18-22" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+              </g>
+            </svg>
+            <figcaption>Визуальная схема защиты данных, банковских операций и цифровых устройств.</figcaption>
+            </figure>
+            <div class="alert-panel danger-panel" aria-label="Главное правило безопасности">
+              <span class="alert-badge"><i data-lucide="triangle-alert"></i> Опасно</span>
+              <h2>Код из SMS нельзя сообщать никому</h2>
+              <p>
+                Ни банк, ни полиция, ни Госуслуги, ни оператор связи не попросят назвать код, ПИН-код, CVC или
+                перевести деньги на “безопасный счет”.
+              </p>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section intro-section">
+        <div class="container">
+          <div class="quick-route" aria-label="Быстрый маршрут по сайту">
+            <article>
+              <span>01</span>
+              <h3>Нужно быстро проверить себя?</h3>
+              <p>Начните с интерактивного квиза и тренажеров.</p>
+              <a href="#training">Перейти к тренажеру</a>
+            </article>
+            <article>
+              <span>02</span>
+              <h3>Помочь старшим родственникам?</h3>
+              <p>Откройте крупную памятку и распечатайте правила.</p>
+              <a href="#seniors">Открыть памятку</a>
+            </article>
+            <article>
+              <span>03</span>
+              <h3>Есть подозрение на обман?</h3>
+              <p>Сразу переходите к действиям и контактам помощи.</p>
+              <a href="#if-deceived">Что делать</a>
+            </article>
+          </div>
+
+          <div class="section-heading">
+            <p class="eyebrow">Сегодня особенно часто</p>
+            <h2>Самые популярные схемы обмана</h2>
+            <p>
+              Мошенники почти всегда создают срочность: “деньги исчезнут”, “родственнику нужна помощь”,
+              “аккаунт взломан”, “кредит оформляют прямо сейчас”. Спокойная пауза часто спасает деньги.
+            </p>
+          </div>
+
+          <div class="cards-grid cards-grid-4">
+            <article class="info-card compact-card risk-card">
+              <div class="card-icon"><i data-lucide="phone-call"></i></div>
+              <span class="card-tag risk-high">Высокий риск</span>
+              <h3>“Безопасный счет”</h3>
+              <p>Просят перевести накопления якобы для защиты. На самом деле это счет мошенников.</p>
+            </article>
+            <article class="info-card compact-card risk-card">
+              <div class="card-icon"><i data-lucide="badge-check"></i></div>
+              <span class="card-tag risk-high">Высокий риск</span>
+              <h3>Код подтверждения</h3>
+              <p>Выманивают SMS-код, чтобы войти в аккаунт и получить доступ к персональным данным.</p>
+            </article>
+            <article class="info-card compact-card risk-card">
+              <div class="card-icon"><i data-lucide="messages-square"></i></div>
+              <span class="card-tag risk-medium">Средний риск</span>
+              <h3>“Срочно займи”</h3>
+              <p>Пишут от имени знакомого или родственника, чей аккаунт уже взломан.</p>
+            </article>
+            <article class="info-card compact-card risk-card">
+              <div class="card-icon"><i data-lucide="chart-no-axes-combined"></i></div>
+              <span class="card-tag risk-high">Высокий риск</span>
+              <h3>Быстрый доход</h3>
+              <p>Обещают гарантированную прибыль, псевдоброкера или “секретный” криптопроект.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section threat-map-section" id="threat-map">
+        <div class="container">
+          <div class="section-heading section-heading-center">
+            <p class="eyebrow">Инфографика угроз</p>
+            <h2>Карта современных цифровых угроз</h2>
+            <p>
+              Мошеннические схемы выглядят по-разному, но почти всегда связаны между собой: звонок, ссылка,
+              мессенджер, поддельный сайт и попытка получить деньги или данные.
+            </p>
+          </div>
+
+          <div class="threat-map-shell" aria-label="Карта современных цифровых угроз">
+            <svg class="threat-connectors" viewBox="0 0 980 690" aria-hidden="true">
+              <path d="M490 345 C420 170 310 122 188 124" />
+              <path d="M490 345 C560 170 670 122 792 124" />
+              <path d="M490 345 C372 324 286 322 188 338" />
+              <path d="M490 345 C608 324 694 322 792 338" />
+              <path d="M490 345 C420 520 310 566 188 558" />
+              <path d="M490 345 C560 520 670 566 792 558" />
+            </svg>
+            <div class="threat-center">
+              <span class="brand-orbit-mark">
+                <svg viewBox="0 0 48 48" aria-hidden="true">
+                  <path d="M24 4 40 10v12c0 10.5-6.4 18.2-16 22-9.6-3.8-16-11.5-16-22V10l16-6Z" />
+                  <path d="M17 24h14M24 17v14" />
+                </svg>
+              </span>
+              <b>КиберЩит</b>
+              <small>центр защиты</small>
+            </div>
+            <article class="threat-node node-phone">
+              <i data-lucide="phone-call"></i>
+              <h3>Телефонное мошенничество</h3>
+              <p>Давление, срочность, “служба безопасности”.</p>
+            </article>
+            <article class="threat-node node-phishing">
+              <i data-lucide="globe-lock"></i>
+              <h3>Фишинг</h3>
+              <p>Ссылки, фальшивые формы оплаты.</p>
+            </article>
+            <article class="threat-node node-deepfake">
+              <i data-lucide="scan-face"></i>
+              <h3>Дипфейки</h3>
+              <p>Голос и видео, похожие на знакомых.</p>
+            </article>
+            <article class="threat-node node-telegram">
+              <i data-lucide="send"></i>
+              <h3>Telegram и чаты</h3>
+              <p>Просьбы занять деньги и “инвестиции”.</p>
+            </article>
+            <article class="threat-node node-invest">
+              <i data-lucide="chart-candlestick"></i>
+              <h3>Инвестиционные схемы</h3>
+              <p>Доход без риска, псевдоброкеры.</p>
+            </article>
+            <article class="threat-node node-sites">
+              <i data-lucide="monitor-smartphone"></i>
+              <h3>Поддельные сайты</h3>
+              <p>Копии банков, магазинов и сервисов.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section scam-work-section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Визуальная схема</p>
+            <h2>Как работает мошенник</h2>
+            <p>Схема помогает увидеть цепочку обмана целиком: от первого контакта до исчезновения злоумышленника.</p>
+          </div>
+
+          <div class="scam-road" aria-label="Как работает мошенник">
+            <svg class="scam-road-line" viewBox="0 0 1120 180" aria-hidden="true">
+              <path d="M60 92 C220 24 320 156 470 86 S720 38 870 96 1010 138 1080 78" />
+              <path class="moving-line" d="M60 92 C220 24 320 156 470 86 S720 38 870 96 1010 138 1080 78" />
+            </svg>
+            <article class="scam-stage">
+              <span>1</span>
+              <i data-lucide="phone-incoming"></i>
+              <h3>Контакт</h3>
+            </article>
+            <article class="scam-stage">
+              <span>2</span>
+              <i data-lucide="timer"></i>
+              <h3>Давление</h3>
+            </article>
+            <article class="scam-stage">
+              <span>3</span>
+              <i data-lucide="key-round"></i>
+              <h3>Получение данных</h3>
+            </article>
+            <article class="scam-stage">
+              <span>4</span>
+              <i data-lucide="banknote-arrow-up"></i>
+              <h3>Перевод денег</h3>
+            </article>
+            <article class="scam-stage">
+              <span>5</span>
+              <i data-lucide="user-x"></i>
+              <h3>Исчезновение</h3>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section brand-stats-section">
+        <div class="container">
+          <div class="section-heading section-heading-center">
+            <p class="eyebrow">Цифровая готовность</p>
+            <h2>Безопасность измеряется действиями</h2>
+          </div>
+          <div class="counter-grid" id="brand-stats">
+            <article class="counter-card">
+              <i data-lucide="radar"></i>
+              <strong data-counter="6">0</strong>
+              <span>популярных схем разобрано на сайте</span>
+            </article>
+            <article class="counter-card">
+              <i data-lucide="activity"></i>
+              <strong data-counter="24">0</strong>
+              <span>часа в сутки мошенники используют звонки и мессенджеры</span>
+            </article>
+            <article class="counter-card">
+              <i data-lucide="shield-check"></i>
+              <strong data-counter="15">0</strong>
+              <span>практических способов защиты собрано в памятках</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section rules-section" id="golden-rules">
+        <div class="container">
+          <div class="section-heading section-heading-center">
+            <p class="eyebrow">Блок доверия</p>
+            <h2>5 золотых правил безопасности</h2>
+            <p>Эти правила стоит запомнить, распечатать или отправить близким. Они защищают от большинства схем.</p>
+          </div>
+
+          <div class="golden-grid">
+            <article class="golden-card">
+              <i data-lucide="message-square-lock"></i>
+              <h3>Коды не передавать</h3>
+              <p>SMS, push-коды и пароли нужны только вам.</p>
+            </article>
+            <article class="golden-card">
+              <i data-lucide="phone-off"></i>
+              <h3>Разговор прервать</h3>
+              <p>Если торопят или пугают, положите трубку.</p>
+            </article>
+            <article class="golden-card">
+              <i data-lucide="search-check"></i>
+              <h3>Источник проверить</h3>
+              <p>Перезванивайте по официальному номеру.</p>
+            </article>
+            <article class="golden-card">
+              <i data-lucide="credit-card"></i>
+              <h3>Карту не раскрывать</h3>
+              <p>CVC, ПИН-код и срок действия нельзя диктовать.</p>
+            </article>
+            <article class="golden-card">
+              <i data-lucide="users-round"></i>
+              <h3>Советоваться</h3>
+              <p>Пауза и звонок близким часто спасают деньги.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section knowledge-section">
+        <div class="container knowledge-card">
+          <div class="knowledge-graphic" aria-hidden="true">
+            <svg viewBox="0 0 260 260">
+              <path d="M130 18 218 52v66c0 62-34 106-88 130-54-24-88-68-88-130V52l88-34Z" />
+              <path d="M84 108h92M84 136h72M84 164h48" />
+              <circle cx="178" cy="164" r="30" />
+              <path d="m164 164 10 10 24-30" />
+            </svg>
+          </div>
+          <div>
+            <p class="eyebrow">Блок доверия</p>
+            <h2>Знания — лучшая защита</h2>
+            <blockquote>
+              “Мошенник побеждает, когда человек остается один на один со страхом. Безопасность начинается с паузы,
+              проверки и разговора с теми, кому вы доверяете.”
+            </blockquote>
+            <div class="trust-icons">
+              <span><i data-lucide="shield-check"></i> Проверка</span>
+              <span><i data-lucide="lock"></i> Данные под защитой</span>
+              <span><i data-lucide="users-round"></i> Помощь близких</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section training-section" id="training">
+        <div class="container">
+          <div class="section-heading section-heading-center">
+            <p class="eyebrow">Интерактивное обучение</p>
+            <h2>Проверь себя: сможете ли вы распознать мошенника?</h2>
+            <p>
+              Практические тренажеры помогают не просто прочитать правила, а отработать реальные ситуации:
+              звонок из “банка”, сообщение в мессенджере, фишинговый сайт или опасная инвестиционная схема.
+            </p>
+          </div>
+
+          <div class="learning-dashboard">
+            <aside class="progress-panel" aria-label="Личный прогресс">
+              <div class="progress-header">
+                <span class="progress-avatar"><i data-lucide="user-check"></i></span>
+                <div>
+                  <h3>Личный прогресс</h3>
+                  <p>Без регистрации, данные хранятся только в вашем браузере.</p>
+                </div>
+              </div>
+              <div class="progress-metrics" id="progress-metrics"></div>
+              <div class="achievement-list" id="achievement-list"></div>
+              <button class="mini-button" type="button" id="reset-progress">Сбросить прогресс</button>
+            </aside>
+
+            <div class="training-workspace">
+              <div class="training-tabs" role="tablist" aria-label="Интерактивные модули">
+                <button class="training-tab is-active" type="button" data-module-target="quiz" role="tab" aria-selected="true" aria-controls="module-quiz">Квиз</button>
+                <button class="training-tab" type="button" data-module-target="phone" role="tab" aria-selected="false" aria-controls="module-phone">Звонок</button>
+                <button class="training-tab" type="button" data-module-target="chat" role="tab" aria-selected="false" aria-controls="module-chat">Чат</button>
+                <button class="training-tab" type="button" data-module-target="phishing" role="tab" aria-selected="false" aria-controls="module-phishing">Фишинг</button>
+                <button class="training-tab" type="button" data-module-target="redflags" role="tab" aria-selected="false" aria-controls="module-redflags">Красный флаг</button>
+                <button class="training-tab" type="button" data-module-target="checklist" role="tab" aria-selected="false" aria-controls="module-checklist">Чек-лист</button>
+                <button class="training-tab" type="button" data-module-target="memo" role="tab" aria-selected="false" aria-controls="module-memo">Памятка</button>
+                <button class="training-tab" type="button" data-module-target="schemes" role="tab" aria-selected="false" aria-controls="module-schemes">Схемы</button>
+              </div>
+
+              <div class="training-panel is-active" id="module-quiz" role="tabpanel">
+                <div class="module-heading">
+                  <div>
+                    <p class="eyebrow">Тест по кибербезопасности</p>
+                    <h3>20 вопросов по современным схемам мошенников</h3>
+                  </div>
+                  <button class="button button-primary" type="button" id="quiz-start">Начать квиз</button>
+                </div>
+                <div class="module-surface" id="quiz-root"></div>
+              </div>
+
+              <div class="training-panel" id="module-phone" role="tabpanel" hidden>
+                <div class="module-heading">
+                  <div>
+                    <p class="eyebrow">Симулятор звонка</p>
+                    <h3>Выберите безопасную реакцию на подозрительный звонок</h3>
+                  </div>
+                  <button class="button button-primary" type="button" id="phone-next">Новый сценарий</button>
+                </div>
+                <div class="module-surface" id="phone-root"></div>
+              </div>
+
+              <div class="training-panel" id="module-chat" role="tabpanel" hidden>
+                <div class="module-heading">
+                  <div>
+                    <p class="eyebrow">Симулятор переписки</p>
+                    <h3>Распознайте опасное сообщение в мессенджере</h3>
+                  </div>
+                  <button class="button button-primary" type="button" id="chat-next">Новый кейс</button>
+                </div>
+                <div class="module-surface chat-surface" id="chat-root"></div>
+              </div>
+
+              <div class="training-panel" id="module-phishing" role="tabpanel" hidden>
+                <div class="module-heading">
+                  <div>
+                    <p class="eyebrow">Тренажер сайтов</p>
+                    <h3>Определите фишинговый сайт</h3>
+                  </div>
+                  <button class="button button-primary" type="button" id="phishing-next">Следующий сайт</button>
+                </div>
+                <div class="module-surface" id="phishing-root"></div>
+              </div>
+
+              <div class="training-panel" id="module-redflags" role="tabpanel" hidden>
+                <div class="module-heading">
+                  <div>
+                    <p class="eyebrow">Игра “Красный флаг”</p>
+                    <h3>Найдите опасные признаки в сообщении</h3>
+                  </div>
+                  <button class="button button-primary" type="button" id="redflag-next">Новое сообщение</button>
+                </div>
+                <div class="module-surface" id="redflag-root"></div>
+              </div>
+
+              <div class="training-panel" id="module-checklist" role="tabpanel" hidden>
+                <div class="module-heading">
+                  <div>
+                    <p class="eyebrow">Самопроверка</p>
+                    <h3>Чек-лист личной цифровой безопасности</h3>
+                  </div>
+                </div>
+                <div class="module-surface" id="checklist-root"></div>
+              </div>
+
+              <div class="training-panel" id="module-memo" role="tabpanel" hidden>
+                <div class="module-heading">
+                  <div>
+                    <p class="eyebrow">Генератор памятки</p>
+                    <h3>Сформировать памятку для семьи</h3>
+                  </div>
+                </div>
+                <div class="module-surface" id="memo-root"></div>
+              </div>
+
+              <div class="training-panel" id="module-schemes" role="tabpanel" hidden>
+                <div class="module-heading">
+                  <div>
+                    <p class="eyebrow">Локальная база</p>
+                    <h3>Последние схемы мошенников</h3>
+                  </div>
+                </div>
+                <div class="module-surface" id="schemes-root"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-muted" id="fraud-types">
+        <div class="container">
+          <div class="section-heading">
+            <svg class="section-art" viewBox="0 0 180 120" aria-hidden="true">
+              <rect x="28" y="26" width="58" height="76" rx="14" />
+              <path d="M44 54h26M44 70h18" />
+              <circle cx="124" cy="54" r="28" />
+              <path d="m112 54 8 8 18-24" />
+              <path d="M92 70h36" />
+            </svg>
+            <p class="eyebrow">Раздел 1</p>
+            <h2>Виды мошенничества</h2>
+            <p>
+              Ниже собраны распространенные схемы 2025–2026 годов. У каждой схемы есть признаки, пример и простой
+              способ правильно отреагировать.
+            </p>
+          </div>
+
+          <div class="fraud-map" aria-label="Карта видов мошенничества">
+            <article class="fraud-type-card">
+              <i data-lucide="phone-call"></i>
+              <span class="risk-pill risk-high">Высокий риск</span>
+              <h3>Телефонное мошенничество</h3>
+              <p>Звонки от имени банков, полиции, ФСБ, прокуратуры и “служб безопасности”.</p>
+            </article>
+            <article class="fraud-type-card">
+              <i data-lucide="file-lock-2"></i>
+              <span class="risk-pill risk-high">Высокий риск</span>
+              <h3>Госуслуги</h3>
+              <p>Кража аккаунтов, поддельные уведомления, получение кодов подтверждения.</p>
+            </article>
+            <article class="fraud-type-card">
+              <i data-lucide="globe-lock"></i>
+              <span class="risk-pill risk-medium">Средний риск</span>
+              <h3>Фишинг</h3>
+              <p>Поддельные магазины, доставка, страницы банков и формы оплаты.</p>
+            </article>
+            <article class="fraud-type-card">
+              <i data-lucide="message-circle-warning"></i>
+              <span class="risk-pill risk-medium">Средний риск</span>
+              <h3>Мессенджеры</h3>
+              <p>Просьбы занять деньги, взломанные аккаунты, розыгрыши и инвестиционные чаты.</p>
+            </article>
+            <article class="fraud-type-card">
+              <i data-lucide="chart-candlestick"></i>
+              <span class="risk-pill risk-high">Высокий риск</span>
+              <h3>Инвестиции</h3>
+              <p>Псевдоброкеры, криптосхемы, пирамиды и обещания дохода без риска.</p>
+            </article>
+            <article class="fraud-type-card">
+              <i data-lucide="scan-face"></i>
+              <span class="risk-pill risk-new">Новый тип угрозы</span>
+              <h3>Искусственный интеллект</h3>
+              <p>Дипфейки, синтезированные голоса, поддельные видео и документы.</p>
+            </article>
+          </div>
+
+          <article class="topic-block">
+            <div class="topic-heading">
+              <span class="topic-number">01</span>
+              <div>
+                <h3>Телефонное мошенничество</h3>
+                <p>
+                  Злоумышленники представляются сотрудниками банка, полиции, ФСБ, прокуратуры, операторов связи или
+                  “службы безопасности”. Их цель — заставить человека действовать быстро и без проверки.
+                </p>
+              </div>
+            </div>
+
+            <div class="scheme-grid">
+              <article class="scheme-card">
+                <div class="scheme-icon"><i data-lucide="landmark"></i></div>
+                <h4>“Сотрудник банка”</h4>
+                <p><b>Как действует:</b> сообщает о подозрительной операции, просит назвать код или “отменить” перевод.</p>
+                <p><b>Признаки:</b> давление, просьба назвать данные карты, запрет класть трубку.</p>
+                <p><b>Реакция:</b> завершите звонок и сами позвоните в банк по номеру с карты или сайта банка.</p>
+              </article>
+              <article class="scheme-card">
+                <div class="scheme-icon"><i data-lucide="wallet-cards"></i></div>
+                <h4>“Безопасный счет”</h4>
+                <p><b>Как действует:</b> убеждает перевести деньги на новый счет, чтобы “спасти” накопления.</p>
+                <p><b>Признаки:</b> слова “защищенный канал”, “резервная ячейка”, “операция секретная”.</p>
+                <p><b>Реакция:</b> не переводите деньги. Безопасных счетов для спасения денег не существует.</p>
+              </article>
+              <article class="scheme-card">
+                <div class="scheme-icon"><i data-lucide="siren"></i></div>
+                <h4>“Родственник попал в беду”</h4>
+                <p><b>Как действует:</b> пугает аварией, задержанием, больницей и просит срочно перевести деньги.</p>
+                <p><b>Признаки:</b> звонок ночью или рано утром, слезы, паника, просьба никому не говорить.</p>
+                <p><b>Реакция:</b> положите трубку и перезвоните родственнику по известному номеру.</p>
+              </article>
+              <article class="scheme-card">
+                <div class="scheme-icon"><i data-lucide="file-warning"></i></div>
+                <h4>“На вас оформляют кредит”</h4>
+                <p><b>Как действует:</b> пугает заявкой на кредит и предлагает оформить “встречный” кредит для защиты.</p>
+                <p><b>Признаки:</b> просят идти в банк, брать кредит, переводить деньги частями.</p>
+                <p><b>Реакция:</b> проверьте информацию в своем банке и на Госуслугах, не выполняйте команды звонящего.</p>
+              </article>
+              <article class="scheme-card">
+                <div class="scheme-icon"><i data-lucide="badge-alert"></i></div>
+                <h4>“Звонок из полиции, ФСБ, прокуратуры”</h4>
+                <p><b>Как действует:</b> говорит о “секретной операции”, уголовном деле или помощи следствию.</p>
+                <p><b>Признаки:</b> требуют данные карты, переводы, кредиты, подписку о неразглашении по телефону.</p>
+                <p><b>Реакция:</b> прекратите разговор. Настоящие сотрудники не просят переводить деньги по телефону.</p>
+              </article>
+            </div>
+
+            <div class="scenario-flow" aria-label="Как действует мошенник">
+              <h4><i data-lucide="route"></i> Как действует мошенник</h4>
+              <div class="flow-grid">
+                <div class="flow-step">
+                  <span>1</span>
+                  <b>Пугает</b>
+                  <p>Сообщает о взломе, кредите или беде.</p>
+                </div>
+                <div class="flow-arrow" aria-hidden="true">→</div>
+                <div class="flow-step">
+                  <span>2</span>
+                  <b>Торопит</b>
+                  <p>Просит действовать прямо сейчас.</p>
+                </div>
+                <div class="flow-arrow" aria-hidden="true">→</div>
+                <div class="flow-step">
+                  <span>3</span>
+                  <b>Получает доступ</b>
+                  <p>Выманивает код, карту или перевод.</p>
+                </div>
+                <div class="flow-arrow" aria-hidden="true">→</div>
+                <div class="flow-step flow-loss">
+                  <span>!</span>
+                  <b>Потеря денег</b>
+                  <p>Средства уходят на счета злоумышленников.</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="topic-block">
+            <div class="topic-heading">
+              <span class="topic-number">02</span>
+              <div>
+                <h3>Мошенничество через Госуслуги</h3>
+                <p>
+                  Аккаунт на Госуслугах содержит важные персональные данные. Мошенникам нужен доступ, чтобы узнать
+                  документы, подать заявки или использовать личный кабинет для дальнейших схем.
+                </p>
+              </div>
+            </div>
+
+            <div class="split-grid">
+              <div class="info-panel">
+                <h4>Что используют мошенники</h4>
+                <ul class="clean-list">
+                  <li>Фальшивые уведомления о взломе, выплате, штрафе или “обновлении данных”.</li>
+                  <li>Поддельные сайты, похожие на Госуслуги, но с другим адресом.</li>
+                  <li>Звонки от “службы поддержки”, “МФЦ”, “оператора связи” или “отдела кадров”.</li>
+                  <li>Просьбу назвать код подтверждения, чтобы якобы отменить опасное действие.</li>
+                </ul>
+              </div>
+              <div class="notice notice-danger strong-warning">
+                <i data-lucide="triangle-alert"></i>
+                <h4>Никогда не сообщайте коды из SMS третьим лицам</h4>
+                <p>
+                  Если код пришел без вашего запроса, это уже тревожный сигнал. Не пересылайте его в чат и не
+                  называйте по телефону.
+                </p>
+              </div>
+            </div>
+
+            <div class="notice notice-expert example-card">
+              <i data-lucide="badge-info"></i>
+              <b>Пример:</b> человеку пишут, что его учетная запись “под угрозой”, и просят назвать код для отмены
+              входа. На самом деле код подтверждает вход мошенника.
+            </div>
+          </article>
+
+          <article class="topic-block">
+            <div class="topic-heading">
+              <span class="topic-number">03</span>
+              <div>
+                <h3>Фишинг: поддельные сайты и страницы оплаты</h3>
+                <p>
+                  Фишинг — это попытка выманить логин, пароль, данные карты или код через сайт, письмо, SMS или
+                  сообщение, похожее на настоящее.
+                </p>
+              </div>
+            </div>
+
+            <div class="cards-grid">
+              <article class="info-card">
+                <h4>Поддельные магазины</h4>
+                <p>Товар стоит подозрительно дешево, продавец просит предоплату, а контакты скрыты или не работают.</p>
+              </article>
+              <article class="info-card">
+                <h4>Ложная доставка</h4>
+                <p>Присылают ссылку “для получения посылки” или “оплаты доставки”, где просят данные карты.</p>
+              </article>
+              <article class="info-card">
+                <h4>Фальшивые банки</h4>
+                <p>Страница похожа на сайт банка, но адрес отличается одной буквой, лишним словом или странным доменом.</p>
+              </article>
+            </div>
+
+            <div class="notice notice-expert checklist-box">
+              <i data-lucide="list-checks"></i>
+              <h4>Чек-лист перед вводом данных</h4>
+              <ul class="check-list columns-list">
+                <li>Проверьте адрес сайта в строке браузера.</li>
+                <li>Ищите официальный домен, а не похожее название.</li>
+                <li>Не вводите карту на странице из случайной ссылки.</li>
+                <li>Проверьте отзывы и контакты магазина.</li>
+                <li>Осторожно относитесь к большой скидке “только сегодня”.</li>
+                <li>Не скачивайте файлы и приложения из непроверенных сообщений.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="topic-block">
+            <div class="topic-heading">
+              <span class="topic-number">04</span>
+              <div>
+                <h3>Мошенничество в мессенджерах</h3>
+                <p>
+                  Telegram, WhatsApp и другие мессенджеры удобны для общения, но мошенники используют доверие к
+                  знакомым людям, чатам и быстрым переводам.
+                </p>
+              </div>
+            </div>
+
+            <div class="cards-grid cards-grid-5">
+              <article class="info-card compact-card">
+                <h4>“Срочно займи денег”</h4>
+                <p>Проверьте просьбу звонком. Не переводите деньги только по сообщению.</p>
+              </article>
+              <article class="info-card compact-card">
+                <h4>Голосовой дипфейк</h4>
+                <p>Голос может быть похожим. Задайте личный вопрос или перезвоните.</p>
+              </article>
+              <article class="info-card compact-card">
+                <h4>Взломанный аккаунт</h4>
+                <p>Если знакомый просит код или ссылку, скорее всего, пишет не он.</p>
+              </article>
+              <article class="info-card compact-card">
+                <h4>Розыгрыши</h4>
+                <p>“Вы выиграли” часто означает попытку получить карту или оплату комиссии.</p>
+              </article>
+              <article class="info-card compact-card">
+                <h4>Инвестиционные чаты</h4>
+                <p>“Закрытый сигнал” и “прибыль без риска” — повод выйти из чата.</p>
+              </article>
+            </div>
+          </article>
+
+          <article class="topic-block">
+            <div class="topic-heading">
+              <span class="topic-number">05</span>
+              <div>
+                <h3>Инвестиционное мошенничество</h3>
+                <p>
+                  Псевдоброкеры, криптовалютные схемы и финансовые пирамиды обещают быстрый доход, показывают
+                  красивые графики и убеждают внести все больше денег.
+                </p>
+              </div>
+            </div>
+
+            <div class="split-grid">
+              <div class="info-panel">
+                <h4>Тревожные признаки</h4>
+                <ul class="clean-list">
+                  <li>Доход “гарантирован” и сильно выше обычных банковских ставок.</li>
+                  <li>Компания не найдена в реестрах Банка России.</li>
+                  <li>Просят пополнить счет криптовалютой или переводом физическому лицу.</li>
+                  <li>Нужно срочно внести деньги, иначе “место сгорит”.</li>
+                  <li>Для вывода прибыли требуют новый платеж: налог, страховку, комиссию.</li>
+                </ul>
+              </div>
+              <div class="notice notice-important strong-warning">
+                <i data-lucide="badge-alert"></i>
+                <h4>Если доход гарантируют — это повод насторожиться</h4>
+                <p>
+                  Инвестиции всегда связаны с риском. Обещание прибыли без риска — частый признак пирамиды или
+                  псевдоброкера.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article class="topic-block">
+            <div class="topic-heading">
+              <span class="topic-number">06</span>
+              <div>
+                <h3>Мошенничество через искусственный интеллект</h3>
+                <p>
+                  Нейросети помогают создавать правдоподобные голоса, видео, изображения и документы. Поэтому в
+                  2025–2026 годах важно проверять не только текст, но и сам факт обращения.
+                </p>
+              </div>
+            </div>
+
+            <div class="cards-grid">
+              <article class="info-card">
+                <h4>Дипфейки и видеозвонки</h4>
+                <p>На видео может быть “руководитель”, “родственник” или “сотрудник”, который просит перевести деньги.</p>
+              </article>
+              <article class="info-card">
+                <h4>Синтезированный голос</h4>
+                <p>Коротких аудиозаписей бывает достаточно, чтобы подделать интонации знакомого человека.</p>
+              </article>
+              <article class="info-card">
+                <h4>Фальшивые документы</h4>
+                <p>Мошенники делают поддельные справки, квитанции, скриншоты переводов и “служебные удостоверения”.</p>
+              </article>
+            </div>
+            <div class="notice notice-expert example-card">
+              <i data-lucide="shield-question"></i>
+              <b>Как проверить:</b> договоритесь с близкими о кодовой фразе, перезванивайте по старому номеру,
+              просите включить камеру и выполнить простое действие, не переводите деньги во время разговора.
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="protection">
+        <div class="container">
+          <div class="section-heading">
+            <svg class="section-art" viewBox="0 0 180 120" aria-hidden="true">
+              <path d="M90 14 142 34v38c0 34-20 58-52 72-32-14-52-38-52-72V34l52-20Z" />
+              <path d="M70 68h40M90 48v40" />
+              <circle cx="90" cy="68" r="14" />
+            </svg>
+            <p class="eyebrow">Раздел 2</p>
+            <h2>Как защититься</h2>
+            <p>
+              Безопасность начинается с привычек. Не нужно быть техническим специалистом: достаточно знать, какие
+              действия нельзя выполнять под давлением.
+            </p>
+          </div>
+
+          <div class="protection-grid">
+            <article class="info-panel">
+              <h3>Основные правила безопасности</h3>
+              <ul class="check-list">
+                <li>Не сообщайте коды из SMS, push-уведомлений и писем.</li>
+                <li>Не называйте ПИН-код, CVC, срок действия карты и пароли.</li>
+                <li>Не переходите по ссылкам из подозрительных сообщений.</li>
+                <li>Проверяйте адрес сайта перед вводом данных.</li>
+                <li>Используйте сложные разные пароли для важных аккаунтов.</li>
+                <li>Не устанавливайте приложения по просьбе незнакомого человека.</li>
+              </ul>
+            </article>
+
+            <article class="info-panel">
+              <h3>Безопасность аккаунтов</h3>
+              <ul class="check-list">
+                <li>Включите двухфакторную аутентификацию там, где это возможно.</li>
+                <li>Используйте менеджер паролей или храните пароли в надежном месте.</li>
+                <li>Добавьте резервные контакты и проверенный адрес электронной почты.</li>
+                <li>Периодически смотрите историю входов и завершайте чужие сессии.</li>
+                <li>Если получили код входа без запроса, сразу смените пароль.</li>
+              </ul>
+            </article>
+
+            <article class="info-panel">
+              <h3>Безопасность банковских операций</h3>
+              <ul class="check-list">
+                <li>Проверяйте сумму, получателя и назначение платежа перед подтверждением.</li>
+                <li>Не переводите деньги по инструкции из звонка или чата.</li>
+                <li>Не сообщайте реквизиты карты “для проверки” или “возврата денег”.</li>
+                <li>При подозрительной операции звоните в банк сами, по официальному номеру.</li>
+                <li>Установите лимиты на переводы и уведомления по операциям.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-muted" id="if-deceived">
+        <div class="container">
+          <div class="section-heading">
+            <svg class="section-art" viewBox="0 0 180 120" aria-hidden="true">
+              <rect x="36" y="24" width="108" height="72" rx="16" />
+              <path d="M58 50h54M58 68h32" />
+              <circle cx="126" cy="70" r="22" />
+              <path d="M126 58v15M126 82h.1" />
+            </svg>
+            <p class="eyebrow">Раздел 3</p>
+            <h2>Что делать, если вас обманули</h2>
+            <p>
+              Даже если перевод уже сделан, действовать нужно быстро. Чем раньше вы обратитесь в банк и полицию,
+              тем больше шансов заблокировать часть операций и сохранить доказательства.
+            </p>
+          </div>
+
+          <div class="response-timeline">
+            <article class="step-card">
+              <span><i data-lucide="message-circle-off"></i></span>
+              <h3>Прекратите общение</h3>
+              <p>Не спорьте и не продолжайте разговор. Сохраните переписку, но больше ничего не отправляйте.</p>
+            </article>
+            <article class="step-card">
+              <span><i data-lucide="landmark"></i></span>
+              <h3>Свяжитесь с банком</h3>
+              <p>Позвоните по официальному номеру, заблокируйте карту и сообщите о мошеннической операции.</p>
+            </article>
+            <article class="step-card">
+              <span><i data-lucide="key-round"></i></span>
+              <h3>Смените пароли</h3>
+              <p>Начните с банка, Госуслуг, почты, мессенджеров и социальных сетей.</p>
+            </article>
+            <article class="step-card">
+              <span><i data-lucide="shield-x"></i></span>
+              <h3>Заблокируйте доступы</h3>
+              <p>Завершите чужие сессии, отключите подозрительные приложения и проверьте переадресацию номера.</p>
+            </article>
+            <article class="step-card">
+              <span><i data-lucide="badge-alert"></i></span>
+              <h3>Обратитесь в полицию</h3>
+              <p>Подайте заявление в ближайшем отделе полиции или через официальный порядок приема обращений.</p>
+            </article>
+            <article class="step-card">
+              <span><i data-lucide="folder-search"></i></span>
+              <h3>Соберите доказательства</h3>
+              <p>Сохраните номера, ссылки, чеки, скриншоты, записи звонков, данные карт и время операций.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section seniors-section" id="seniors">
+        <div class="container">
+          <div class="senior-callout">
+            <svg class="section-art" viewBox="0 0 180 120" aria-hidden="true">
+              <circle cx="68" cy="50" r="24" />
+              <circle cx="114" cy="50" r="24" />
+              <path d="M36 102c8-26 54-26 64 0M84 102c8-26 54-26 64 0" />
+              <path d="M84 74c8 12 18 12 30 0" />
+            </svg>
+            <p class="eyebrow"><i data-lucide="heart-handshake"></i> Раздел 4</p>
+            <h2>Памятка для пожилых людей</h2>
+            <p>
+              Если звонок пугает, торопит или просит деньги — это опасно. Самое правильное действие: остановиться,
+              положить трубку и поговорить с родными.
+            </p>
+          </div>
+
+          <div class="senior-banner">
+            <i data-lucide="phone-off"></i>
+            <div>
+              <span>Сначала положите трубку.</span>
+              <strong>Потом посоветуйтесь с близкими.</strong>
+            </div>
+          </div>
+
+          <div class="big-warning">ПОЛОЖИТЕ ТРУБКУ И ПОСОВЕТУЙТЕСЬ С РОДНЫМИ</div>
+
+          <div class="senior-rules">
+            <div class="senior-rule">Не доверяйте незнакомым звонкам, даже если человек говорит уверенно.</div>
+            <div class="senior-rule">Никогда не переводите деньги по телефону.</div>
+            <div class="senior-rule">Не называйте коды из SMS, данные карты и пароли.</div>
+            <div class="senior-rule">Всегда перезванивайте близким самостоятельно.</div>
+            <div class="senior-rule">Если страшно или непонятно — попросите помощи у родственников.</div>
+          </div>
+
+          <div class="senior-actions">
+            <a class="button button-primary button-large" href="tel:112"><i data-lucide="phone"></i> Позвонить 112</a>
+            <a class="button button-dark button-large" href="#contacts"><i data-lucide="map-pin"></i> Контакты помощи</a>
+            <button class="button button-primary button-large" type="button" id="print-senior-memo"><i data-lucide="printer"></i> Распечатать памятку</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-muted" id="resources">
+        <div class="container">
+          <div class="section-heading">
+            <svg class="section-art" viewBox="0 0 180 120" aria-hidden="true">
+              <rect x="30" y="26" width="120" height="72" rx="16" />
+              <path d="M52 54h76M52 72h44" />
+              <path d="M132 34v20h20" />
+              <circle cx="62" cy="86" r="7" />
+              <circle cx="90" cy="86" r="7" />
+            </svg>
+            <p class="eyebrow">Раздел 5</p>
+            <h2>Полезные ресурсы</h2>
+            <p>Официальные сайты, где можно проверить информацию, получить памятки и найти актуальные контакты.</p>
+          </div>
+
+          <div class="resource-grid">
+            <article class="resource-card">
+              <i data-lucide="badge-check"></i>
+              <h3>Госуслуги</h3>
+              <p>Личный кабинет, восстановление доступа, проверка уведомлений и безопасность учетной записи.</p>
+              <a class="button button-primary" href="https://www.gosuslugi.ru/" target="_blank" rel="noopener">Перейти</a>
+            </article>
+            <article class="resource-card">
+              <i data-lucide="shield"></i>
+              <h3>МВД России</h3>
+              <p>Официальная информация полиции, прием обращений и материалы о противодействии преступности.</p>
+              <a class="button button-primary" href="https://мвд.рф/" target="_blank" rel="noopener">Перейти</a>
+            </article>
+            <article class="resource-card">
+              <i data-lucide="landmark"></i>
+              <h3>Банк России</h3>
+              <p>Памятки о финансовой безопасности, список нелегальных компаний и телефоны контактного центра.</p>
+              <a class="button button-primary" href="https://www.cbr.ru/" target="_blank" rel="noopener">Перейти</a>
+            </article>
+            <article class="resource-card">
+              <i data-lucide="info"></i>
+              <h3>Объясняем.рф</h3>
+              <p>Понятные разъяснения по государственным сервисам, цифровой безопасности и действиям граждан.</p>
+              <a class="button button-primary" href="https://объясняем.рф/" target="_blank" rel="noopener">Перейти</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contacts-section" id="contacts">
+        <div class="container contacts-card">
+          <div>
+            <p class="eyebrow">Экстренная помощь</p>
+            <h2>Куда обращаться при подозрении на мошенничество</h2>
+            <p>
+              Если есть угроза жизни или преступление происходит прямо сейчас — звоните 112. Если похищены деньги —
+              сразу свяжитесь с банком и подайте заявление в полицию.
+            </p>
+          </div>
+          <div class="contact-actions">
+            <a class="button button-primary" href="tel:112"><i data-lucide="phone-call"></i> 112</a>
+            <a class="button button-secondary" href="tel:102"><i data-lucide="siren"></i> 102</a>
+            <a class="button button-secondary" href="tel:88003003000"><i data-lucide="landmark"></i> 8 800 300-30-00</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section sources-section">
+        <div class="container">
+          <p class="eyebrow">Источники для подготовки материалов</p>
+          <p>
+            Банк России: статистика противодействия кибермошенничеству за 2025 год, рекомендации о звонках от имени
+            банков и правоохранительных органов, признаки финансовых пирамид и обзор нелегальной деятельности.
+            Также использованы открытые разъяснения Генеральной прокуратуры РФ, Госуслуг и Объясняем.рф.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <svg class="footer-pattern" viewBox="0 0 1200 260" aria-hidden="true">
+        <path d="M0 170 C220 90 360 210 560 130 S900 40 1200 120" />
+        <path d="M120 220 C320 150 430 230 640 180 S940 120 1120 190" />
+        <circle cx="180" cy="145" r="7" />
+        <circle cx="560" cy="130" r="7" />
+        <circle cx="920" cy="70" r="7" />
+        <circle cx="1120" cy="190" r="7" />
+      </svg>
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a class="logo footer-logo" href="#top" aria-label="На главную">
+            <span class="logo-mark brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 48 48">
+                <path d="M24 4 40 10v12c0 10.5-6.4 18.2-16 22-9.6-3.8-16-11.5-16-22V10l16-6Z" />
+                <path d="M17 24h14M24 17v14M17.5 16.5 31 30" />
+                <circle cx="24" cy="24" r="4" />
+              </svg>
+            </span>
+            <span class="logo-text">
+              <strong>КиберЩит Норильск</strong>
+              <small>Защита от цифрового мошенничества для каждого</small>
+            </span>
+          </a>
+          <p>Информационный сайт для конкурса по цифровой безопасности. Простые правила, официальные источники и понятные действия при угрозе.</p>
+        </div>
+        <nav class="footer-nav" aria-label="Навигация в подвале">
+          <a href="#fraud-types">Виды мошенничества</a>
+          <a href="#golden-rules">5 правил</a>
+          <a href="#protection">Как защититься</a>
+          <a href="#if-deceived">Если обманули</a>
+          <a href="#seniors">Памятка</a>
+          <a href="#resources">Ресурсы</a>
+        </nav>
+        <div class="footer-help">
+          <span>Экстренно</span>
+          <a href="tel:112">112</a>
+          <p>© 2026 Норильск против мошенников</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/data.js" defer></script>
+    <script src="js/storage.js" defer></script>
+    <script src="js/notifications.js" defer></script>
+    <script src="js/achievements.js" defer></script>
+    <script src="js/progress.js" defer></script>
+    <script src="js/quiz.js" defer></script>
+    <script src="js/phoneSimulator.js" defer></script>
+    <script src="js/chatSimulator.js" defer></script>
+    <script src="js/phishingTrainer.js" defer></script>
+    <script src="js/redFlagGame.js" defer></script>
+    <script src="js/checklist.js" defer></script>
+    <script src="js/memoGenerator.js" defer></script>
+    <script src="js/latestSchemes.js" defer></script>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
